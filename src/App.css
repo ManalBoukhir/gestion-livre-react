@@ -1,38 +1,209 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f6fa;
+  color: #263445;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+/* NAVIGATION */
+nav {
+  background-color: #172b4d;
+  padding: 22px 8%;
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 30px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+nav a {
   color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+nav a:hover {
+  color: #f5c36a;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* MAIN */
+.main-content {
+  width: 85%;
+  max-width: 1100px;
+  margin: 45px auto;
+  flex: 1;
+}
+
+h1 {
+  color: #172b4d;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+h3 {
+  margin-bottom: 12px;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.book-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5eaf0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+.book-card h3 a {
+  color: #244b78;
+  text-decoration: none;
+}
+
+.book-card h3 a:hover {
+  color: #d69b36;
+}
+
+.book-card p {
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+input,
+select {
+  padding: 12px 15px;
+  border: 1px solid #d5dce5;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background-color: white;
+  margin: 8px 0 15px;
+}
+
+input:focus,
+select:focus {
+  border-color: #376da5;
+  box-shadow: 0 0 0 3px rgba(55, 109, 165, 0.1);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #34465e;
+  margin-top: 12px;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 25px auto;
+}
+
+.book-form {
+  background-color: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.book-form input,
+.book-form select {
+  width: 100%;
+}
+
+.book-form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #244b78;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-form button:hover {
+  background-color: #172b4d;
+}
+
+.error {
+  border: 1px solid #e05252 !important;
+}
+
+.book-form p {
+  color: #d94343;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.main-content > div > a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #244b78;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.main-content > div > a:hover {
+  color: #d69b36;
+}
+
+.main-content > div > p {
+  margin: 15px 0;
+  color: #68778a;
+  line-height: 1.8;
+}
+
+.footer {
+  background-color: #172b4d;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  nav {
+    padding: 18px;
+    gap: 18px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .main-content {
+    width: 92%;
+    margin: 30px auto;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .book-form {
+    padding: 22px;
   }
 }
+
