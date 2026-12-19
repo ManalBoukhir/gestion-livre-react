@@ -37,3 +37,7 @@ Elle permet de consulter une liste de livres et de naviguer entre différentes p
    ```
 
 L'application sera accessible sur http://localhost:3000.
+
+## Démonstration GitHub
+
+Projet présenté pendant notre séance.
